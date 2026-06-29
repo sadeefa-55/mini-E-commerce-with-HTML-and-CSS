@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+
+    <style>
+        *{
+    margin:0;
+    padding:0;
+}
+
+nav{
+    background-color:white;
+    box-shadow:0 4px 12px black;
+    position:sticky;
+    top:0;
+    width:100vw;
+    height:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+nav a{
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:link{
+    color:greenyellow;
+}
+
+nav a:visited{
+    color:greenyellow;
+}
+
+nav a:hover{
+    color:black;
+    text-decoration:underline;
+}
+
+nav a:active{
+    color:violet;
+}
+
+.con{
+    height:500px;
+    background-color:rgb(199,240,199);
+    margin-top:20px;
+    width:100vw;
+}
+
+.in{
+    height:300px;
+    width:400px;
+    margin-left: 900px;
+    border-radius: 20px;
+    background-color:orange;
+    background-image: url("image2.jpg");
+       background-size: cover;
+
+
+    /* border:2px solid black; */
+}
+.small{
+    height: 50px;
+    width:150px;
+    background-color: darkgreen;
+    border-radius: 20px;
+    position: relative;
+    bottom:90px;
+    /* left:100px; */
+        margin:20px;
+
+    text-align: center;
+    color:white;
+    font-size: xx-large;
+}
+
+#main{
+    margin:15px;
+    color:darkgreen;
+}
+
+#side{
+    margin:15px;
+}
+div h1{
+    margin:20px;
+    position:relative;
+    top: 190px;
+
+}
+div h3{
+    margin:20px;
+    position:relative;
+    top: 190px;
+
+}
+    </style>
+</head>
+
+<body>
+    <h1 id="main">MechTool Pro</h1>
+    <p id="side">Precision tools for mechanical engineers.</p>
+    <nav>
+        <a href="list.html" target="_blank">Overview</a>
+        <a href="table.html" target="_blank">Specs</a>
+        <a href="Display.html" target="_blank">Reviews</a>
+        <a href="Display.html" target="_blank">Demo</a>
+        <a href="Display.html" target="_blank">Support</a>
+    </nav>
+
+    <div class="con">
+        <h1>Engineer-grade toolkit</h1>
+        <h3>Precision instruments CAD software, and a rugged case-everything you need in one box.</h3>
+        <div class="in">
+        </div>
+        <div class="small">Click here</div>
+    </div>
+
+</body>
+</html>
